@@ -1,0 +1,40 @@
+name: smart_medicine_reminder
+description: Smart Medicine Reminder App with Supabase backend.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase
+  supabase_flutter: ^2.3.4
+
+  # State management
+  provider: ^6.1.2
+
+  # Image picking (for prescription scanner)
+  image_picker: ^1.0.7
+
+  # Local notifications
+  flutter_local_notifications: ^17.1.2
+
+  # Timezone support for notifications
+  timezone: ^0.9.4
+
+  # UUID generator
+  uuid: ^4.3.3
+
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
